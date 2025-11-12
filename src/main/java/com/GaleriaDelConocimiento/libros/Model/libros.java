@@ -1,4 +1,4 @@
-package com.GaleriaDelConocimiento.vstrom.Model;
+package com.GaleriaDelConocimiento.libros.Model;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -14,13 +14,13 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-@Table(name = "Vstrom")
+@Table(name = "libros")
 
-public class Vstrom {
+public class libros {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    int idvstrom;
+    int idvlibro;
 
     @Column(nullable = false, length = 50)
     String nombreLibro;
@@ -37,7 +37,7 @@ public class Vstrom {
     @Column(nullable = false, length = 50)
     String editorial;
 
-    public Vstrom(String nombreLibro, String autor, int anioPublicacion, String genero, String editorial) {
+    public libros(String nombreLibro, String autor, int anioPublicacion, String genero, String editorial) {
         this.nombreLibro = nombreLibro;
         this.autor = autor;
         this.anioPublicacion = anioPublicacion;
